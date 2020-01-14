@@ -24,41 +24,6 @@ Class participation is **required** in this course. You are expected to give **c
 
 We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-ss20.slack.com). We'll use Canvas for grading, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructor via email.
 
-|Week|Class|Dates|Topic|
-|---|---|---|---|
-|1|Jan. 22|Intro to course, review syllabus and go over course expectations.||
-|1|Jan. 24|Introduction to web technologies, history of the Internet.|Join Slack and Github|
-|2|Jan. 29|Introduction to HTML||
-|2|Jan. 31|Github and Atom; build your first website; introduce semester project options|First website assignment|
-|3|Feb. 5|~Intro to CSS~||
-|3|Feb. 7|~CSS, continued~||
-|4|Feb. 12|Intro to CSS||
-|4|Feb. 14|CSS, continued||
-|5|Feb. 19|Color and Contrast|HTML/CSS Quiz In Class|
-|5|Feb. 21|Typography|Styled Site Asssignment|
-|6|Feb. 26|Usability and Accessibility||
-|6|Feb. 28|Workday for Storyboards and Mockups|Storyboards and Mockups, Usability study|
-|7|March 5|Intro to Flexbox||
-|7|March 7|Advanced Flexbox|Flexbox assignment|
-|8|March 12|Workday for First Drafts||
-|8|March 14|Present First Drafts|First drafts due|
-|9|March 19|Desktop site intro. Positioning boot camp||
-|9|March 21|Grid layout||
-|N/A|March 23-31|Spring Break. Throw a party. :surfer:||
-|10|April 2|Advanced grid layout||
-|10|April 4|Grid and CSS media queries|Grid assignment|
-|11|April 9|Javascript and jQuery ||
-|11|April 11|Javascript and jQuery|Javascript and jQuery assignment|
-|12|April 16|TBA -- questions on second drafts||
-|12|April 18|TBA -- advanced design||
-|13|April 23|Work day for second drafts|
-|13|April 25|Present second drafts.|Second drafts|
-|14|April 30|Panel of journalists/alums|Second draft critiques|
-|14|May 2|Data, mapping, new tools from Google news||
-|15|May 7|Grid and Flexbox review||
-|15|May 9|Evaluations, workday, wrapups||
-|Final|Thursday, May 16, 12:30-2:30 p.m.|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|Final assignment|
-
 ### Grade breakdown
 
 |Task|Points|% of Grade|
@@ -74,11 +39,10 @@ We'll be using Slack to facilitate communication about the class, but important 
 
 **Required**
 - Course tracks on [CodeAcademy](https://www.codecademy.com)
-- [How to Code in HTML5 and CSS3](http://howtocodeinhtml.com)
 - [Resilient Web Design](https://resilientwebdesign.com)
 
 #### Attendance
-Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, I will *not* take time to re-explain course material outside of class (legitimate excuses aside). [You can read more about the attendance/participation requirements here.](https://github.com/J4502-SS16/class/wiki/Assignment-%230:-Participation)
+Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, I will *not* take time to re-explain course material outside of class (legitimate excuses aside).
 
 Note: the final is a huge part of your grade. If you do well on the assignments leading up to it, you will most likely do well in this course.
 
