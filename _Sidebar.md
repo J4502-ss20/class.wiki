@@ -8,4 +8,4 @@
 
 ### Assignments
 
-* [Please see course site in Canvas](https://missouri.instructure.com/courses/18775)
+* [Please see course site in Canvas](https://missouri.instructure.com/courses/27417)
