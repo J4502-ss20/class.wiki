@@ -178,6 +178,9 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Stuck Kids](https://features.propublica.org/stuck-kids/illinois-dcfs-children-psychiatric-hospitals-beyond-medical-necessity/)
 - [The Merchant Fleet of Late Medieval and Tudor England, 1400–1580](http://www.medievalandtudorships.org)
 - [Color Wheels, Charts and Tables Throughout History](http://publicdomainreview.org/collections/colour-wheels-charts-and-tables-through-history/)
+- [Is this the future of underwater exploration? (Part 1) (BBC Great Barrier Reef)](http://www.bbc.com/travel/bespoke/is-this-the-future-of-underwater-exploration/)
+- [Can science and tourism save the reef? (Part 2) (BBC Great Barrier Reef)](http://www.bbc.com/travel/bespoke/can-science-and-tourism-save-the-reef/)
+
 
 Nontraditional paging: 
 - [The Serengeti Lion](http://ngm.nationalgeographic.com/serengeti-lion/index.html)
