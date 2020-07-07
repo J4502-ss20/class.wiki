@@ -120,6 +120,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Adding Grid to an existing design](https://alistapart.com/article/practical-grid)
 - [CSS Grid Garden](http://cssgridgarden.com)
 - [Here's a Super Quick Way to Try out CSS Grid](http://jensimmons.com/post/aug-15-2017/heres-super-quick-way-try-out-css-grid)
+- [Accordion Rows in CSS Grid](https://meyerweb.com/eric/thoughts/2020/07/01/accordion-rows-in-css-grid/)
 - [CSS Grid Gotchas and Stumbling Blocks](https://www.smashingmagazine.com/2017/09/css-grid-gotchas-stumbling-blocks/)
 - [This website now uses Grid layout](https://hiddedevries.nl/en/blog/2017-07-11-this-website-now-uses-grid-layout)
 - [CSS Grid Layout & Flexbox City (big link dump from Zeldman)](http://www.zeldman.com/2016/03/17/css-grid-layout-and-flexbox-city/)
