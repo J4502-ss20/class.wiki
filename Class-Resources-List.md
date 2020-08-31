@@ -1,5 +1,9 @@
 Here you'll find a list of class resources that will help you through various assignments. Check back as this page will be frequently updated.
 
+## CIS Journalism Resources 
+- [Is Movement Journalism What’s Needed During this Reckoning over Race and Inequality?](https://niemanreports.org/articles/158195/)
+- [Against objectivity](https://www.poynter.org/ethics-trust/2017/against-objectivity/)
+
 ## Books 
 - [Resilient Web Design](https://resilientwebdesign.com)
 
