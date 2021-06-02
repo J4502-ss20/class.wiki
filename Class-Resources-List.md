@@ -29,7 +29,6 @@ Here you'll find a list of class resources that will help you through various as
 - [Well, That Escalated Quickly](http://meyerweb.com/eric/thoughts/2014/12/27/well-that-escalated-quickly/)
 - [Content For Kindness](http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/)
 - [What Would a Human Do?](http://meyerweb.com/eric/thoughts/2017/02/17/preview-video-what-would-a-human-do/)
-- [Instagram uses 'I will rape you' post as Facebook ad in latest algorithm mishap](https://www.theguardian.com/technology/2017/sep/21/instagram-death-threat-facebook-olivia-solon)
 - [Creating distraction free reading experiences](http://azumbrunnen.me/blog/creating-distraction-free-reading-experiences/)
 
 ## Accessibility
