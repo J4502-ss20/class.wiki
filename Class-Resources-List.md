@@ -77,7 +77,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Dive Into HTML5](http://diveintohtml5.info)
 
 ## CSS References
-- [Rachel Andrews' Guide to CSS Layout](https://www.smashingmagazine.com/2018/05/guide-css-layout/)
+- [Learn CSS (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps)
 - [Resilient CSS](https://www.youtube.com/watch?v=u00FY9vADfQ&feature=youtu.be)
 - [Learn Layout](http://learnlayout.com)
 - [CSS Font Sizing](http://bitsofco.de/css-font-sizing/)
