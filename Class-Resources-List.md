@@ -4,7 +4,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Is Movement Journalism What’s Needed During this Reckoning over Race and Inequality?](https://niemanreports.org/articles/158195/)
 - [Against objectivity](https://www.poynter.org/ethics-trust/2017/against-objectivity/)
 - [The Future Mundane](https://vimeo.com/139358108)
-* [LOCAL MEDIA RESPONDS TO GEORGE FLOYD: How Philadelphia Newsrooms Covered a Week of Protests](https://reframe.resolvephilly.org/protest-report/)
+- [LOCAL MEDIA RESPONDS TO GEORGE FLOYD: How Philadelphia Newsrooms Covered a Week of Protests](https://reframe.resolvephilly.org/protest-report/)
 
 ## Books 
 - [Resilient Web Design](https://resilientwebdesign.com)
