@@ -97,8 +97,10 @@ Here you'll find a list of class resources that will help you through various as
 - [CSS Scroll Snap](https://newinweb.com/2018/09/06/css-scroll-snap/)
 - [Multi-Column Layout](https://www.smashingmagazine.com/2019/01/css-multiple-column-layout-multicol/)
 
+
 ## Miscellaneous CSS Tricks and Fun Stuff  
 - [Quick Reminder that Details/Summary is the Easiest Way Ever to Make an Accordion](https://css-tricks.com/quick-reminder-that-details-summary-is-the-easiest-way-ever-to-make-an-accordion/)
+- [How to build a progressively enhanced accordion component with vanilla JS](https://gomakethings.com/how-to-build-a-progressively-enhanced-accordion-component-with-vanilla-js/) (details and summary element)
 - [Javascript Free Accordions](https://gomakethings.com/javascript-free-accordions/)
 - [Three ways to build Crouwel's Hiroshima poster in CSS](https://hiddedevries.nl/en/blog/2019-01-31-three-ways-to-build-crouwels-hiroshima-poster-in-css)
 - [Create a Sticky Hero Section with CSS](https://codyhouse.co/blog/post/sticky-hero-section)
