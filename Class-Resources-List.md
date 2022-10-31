@@ -8,6 +8,8 @@ Here you'll find a list of class resources that will help you through various as
 - [A Recipe to Your Own Home-Coded Personal Website](https://yesterweb.org/zine/issue-02/02/)
 - [When Women Make Headlines](https://pudding.cool/2022/02/women-in-headlines/)
 - [Chesterton’s Fence: A Lesson in Second Order Thinking](https://fs.blog/chestertons-fence/)
+- [Misconceptions about geography](https://storymaps.arcgis.com/stories/1e7f582d478a4b99bd0c70fffeac4c8b)
+- [Enclaves and Exclaves](https://storymaps.arcgis.com/stories/e927741a6a1c4157a1e3a91a2645f3f8)
 
 ## Books 
 - [Resilient Web Design](https://resilientwebdesign.com)
