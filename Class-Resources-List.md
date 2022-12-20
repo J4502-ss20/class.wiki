@@ -4,7 +4,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Is Movement Journalism What’s Needed During this Reckoning over Race and Inequality?](https://niemanreports.org/articles/158195/)
 - [Against objectivity](https://www.poynter.org/ethics-trust/2017/against-objectivity/)
 - [The Future Mundane](https://vimeo.com/139358108)
-- [LOCAL MEDIA RESPONDS TO GEORGE FLOYD: How Philadelphia Newsrooms Covered a Week of Protests](https://reframe.resolvephilly.org/protest-report/)
+- [Metaphors We Web By](https://maggieappleton.com/metaphors-web)
 - [A Recipe to Your Own Home-Coded Personal Website](https://yesterweb.org/zine/issue-02/02/)
 - [When Women Make Headlines](https://pudding.cool/2022/02/women-in-headlines/)
 - [Chesterton’s Fence: A Lesson in Second Order Thinking](https://fs.blog/chestertons-fence/)
