@@ -4,6 +4,7 @@ Here you'll find a list of class resources that will help you through various as
 - [His Name was Emmett Till](https://www.theatlantic.com/magazine/archive/2021/09/barn-emmett-till-murder/619493/)
 - [Barbie, Her House 
 and the American Dream](https://www.nytimes.com/interactive/2023/06/23/realestate/barbie-dreamhouse.html)
+- [Apollo In Real Time](https://apolloinrealtime.org/11/)
 - [Is Movement Journalism What’s Needed During this Reckoning over Race and Inequality?](https://niemanreports.org/articles/158195/)
 - [Against objectivity](https://www.poynter.org/ethics-trust/2017/against-objectivity/)
 - [The Future Mundane](https://vimeo.com/139358108)
