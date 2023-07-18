@@ -1,5 +1,12 @@
 Here you'll find a list of class resources that will help you through various assignments. Check back as this page will be frequently updated.
 
+## Tiny HTML
+- [The Tiny Awards](https://waxy.org/2023/07/vote-on-the-tiny-awards/)
+- [A Walking Poem](https://walk.javier.computer)
+- [birdga.me](https://birdga.me/seemly-floor)
+- [ooh.directory](https://ooh.directory/)
+- [Prose Play](https://www.proseplay.net)
+
 ## CIS Journalism Resources 
 - [His Name was Emmett Till](https://www.theatlantic.com/magazine/archive/2021/09/barn-emmett-till-murder/619493/)
 - [Barbie, Her House 
