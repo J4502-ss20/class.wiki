@@ -1,5 +1,9 @@
 Here you'll find a list of class resources that will help you through various assignments. Check back as this page will be frequently updated.
 
+## New Fall 2025 
+
+- [General Condition (Best in Wordpress Design)](https://automattic.design/2025/11/19/best-in-wordpress-design-general-condition/)
+
 ## Tiny HTML
 - [The Tiny Awards](https://waxy.org/2023/07/vote-on-the-tiny-awards/)
 - [A Walking Poem](https://walk.javier.computer)
